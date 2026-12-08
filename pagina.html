@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Ingeniería Industrial - TecNM Saltillo</title>
+    <link href="CSS/style.css" rel="stylesheet">
+    <link rel="icon"
+        href="https://www.wradio.com.co/resizer/v2/NWOYH7OCBNDGNATWHXXHNNWR54.jpg?auth=4a57edbe706744dc6a6997b3e3cb6323c3d4986381522b175fcb497fe2c4c1eb&width=650&height=488&quality=70&smart=true"
+        type="image/png">
+    <style>
+        body div div {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #e9ecef;
+            color: #333;
+        }
+
+        .laboratorio-container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 40px;
+            border: 1px solid #004c99;
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        div h1 {
+            color: #004c99;
+            border-bottom: 4px solid #ffcc00;
+            padding-bottom: 10px;
+            font-size: 2.5em;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        div h2 {
+            color: #1a5e9d;
+            margin-top: 25px;
+            border-left: 6px solid #ffcc00;
+            padding-left: 15px;
+            font-size: 1.6em;
+        }
+
+        h3 {
+            color: #007bff;
+            margin-top: 20px;
+            font-size: 1.3em;
+        }
+
+
+        .seccion-datos {
+            padding: 15px 0;
+        }
+
+        .horario-info,
+        .jefe-info,
+        .multimedia-box {
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+
+        .horario-info {
+            background-color: #e6f0ff;
+            border: 1px solid #b3cfff;
+        }
+
+        .horario-info:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 123, 255, 0.3);
+        }
+
+
+        .jefe-info {
+            background-color: #f7f7f7;
+            border: 1px solid #ddd;
+        }
+
+
+        .multimedia-box {
+            background-color: #f4f4f4;
+            border: 1px solid #ccc;
+        }
+
+        .multimedia-box:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 5px 0 5px 25px;
+            position: relative;
+        }
+
+
+        ul li::before {
+            content: '⚙️';
+            position: absolute;
+            left: 0;
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .restriccion {
+            color: #cc0000;
+            font-weight: bold;
+        }
+
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translate3d(0, -20px, 0);
+            }
+
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header style="z-index: 10000;">
+        <table>
+            <tr>
+                <td onclick="window.location.href='index.html'">Inicio</td>
+                <td onclick="window.location.href='index2.html'">Plan Educativo</td>
+                <td id="SELECTED">Laboratorio Industrial</td>
+                <td onclick="window.location.href='LabManufactura.html'">Laboratorio Manufactura</td>
+            </tr>
+        </table>
+        <h1>Ingeniería Industrial</h1>
+        <a href="https://saltillo.tecnm.mx">
+            <img src="https://its-site-bucket.s3.us-west-2.amazonaws.com/escudo_2977c841a7.png" id="img">
+        </a>
+    </header>
+    <div id="bod">
+        <div class="laboratorio-container">
+
+            <div>
+                <h1 style="text-align: center;">Laboratorio de Ingeniería Industrial</h1>
+                <h2>TecNM Campus Saltillo</h2>
+                <p style="text-align: center;">
+                    El Laboratorio es un espacio clave para la **aplicación práctica de los conocimientos** en
+                    simulación, producción y optimización de sistemas.
+                </p>
+                <hr>
+            </div>
+
+            <section id="general" class="seccion-datos">
+                <h2>Datos Clave y Proyectos</h2>
+                <h3>Responsable y Ubicación</h3>
+                <div class="jefe-info">
+                    <p><strong>Jefe de Área (Departamento Industrial):</strong> M.I.I. José Ricardo Reyes Torres.</p>
+                    <p><strong>Ubicación:</strong> Edificio **B8** (Área de Cómputo e Ingeniería Industrial).</p>
+                </div>
+
+                <h3>Proyectos y Documentación</h3>
+                <ul>
+                    <li>🛠️ Apoyamos proyectos de impacto como la **Simulación de Producción en una Empresa
+                        Industrial**.</li>
+                    <li>✅ Todos los equipos cuentan con un **manual de usuario o de uso** disponible para garantizar la
+                        operación segura y correcta.</li>
+                </ul>
+            </section>
+
+            <hr>
+
+            <section id="horarios-acceso" class="seccion-datos">
+                <h2>Horarios y Gestión de Acceso 🕒</h2>
+
+                <h3>Horarios de Operación</h3>
+                <div class="horario-info">
+                    <p>El laboratorio está disponible en el siguiente horario:</p>
+                    <ul>
+                        <li>**Lunes a Viernes:** De **7:00 a.m. a 9:00 p.m.**</li>
+                        <li>**Horarios Especiales:** Se pueden solicitar para prácticas específicas.</li>
+                    </ul>
+                </div>
+
+                <h3>Gestión de Acceso</h3>
+                <ul>
+                    <li><span class="restriccion">📝 **Requerimiento:**</span> El acceso se gestiona mediante una
+                        **solicitud previa** al personal encargado.</li>
+                    <li><span class="restriccion">👨‍🏫 **Responsabilidad:**</span> La solicitud debe ser gestionada por
+                        el **representante o profesor de la materia**.</li>
+                    <li><span class="restriccion">🚨 **Limitaciones:**</span> El uso está sujeto a la programación de
+                        clases, por lo que la solicitud con anticipación es fundamental.</li>
+                </ul>
+            </section>
+
+            <hr>
+
+            <footer>
+                <p
+                    style="text-align: center; margin-top: 40px; font-size: 0.9em; color: #666; padding-top: 15px; border-top: 1px solid #ccc;">
+                    Contacto: Departamento de Ingeniería Industrial - TecNM Campus Saltillo.
+                </p>
+            </footer>
+
+        </div>
+    </div>
+</body>
+
+</html>

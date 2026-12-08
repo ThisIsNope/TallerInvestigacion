@@ -1,0 +1,85 @@
+html {
+    font-size: 1vw;
+}
+
+body {
+    background-color: #9E9E9E;
+    display: flex; justify-content: center;
+}
+
+header {
+    background-color: #006B5A;
+    height: 10vh;
+    width: 100%;
+    position: absolute;
+    color: black;
+    font-size: 2.2vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    padding: 0vh 1vw;
+    align-items: center;
+    border-bottom: solid #d0cfcf;
+    box-sizing: border-box;
+    justify-content: space-between;
+    position: fixed;
+}
+
+header table {
+    padding: 0 10vw;
+    position: static;
+    border-collapse: collapse;
+    user-select: none;
+    table-layout: fixed;
+}
+
+header td {
+    padding: 0 2vw;
+    width: 6vw;
+    height: 3vw;
+    text-align: center;
+    word-wrap: break-all;
+}
+
+header td:hover {
+    background-color: #024e41;
+    color: white;
+    font-weight: bold;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) ease-in-out;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#SELECTED {
+    background-color: #024e41;
+    color: white;
+    font-weight: bold;
+    transform: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#img {
+    width: 2.5vw;
+    height: 3vw;
+}
+
+#img:hover {
+    cursor: pointer;
+}
+
+#bod {
+    margin: 0 auto;
+    padding-top: 8vh;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+table{
+    margin: 3vh 0;
+    text-align: center;
+    border-collapse: separate;
+    border-spacing: 5vw 2vh;
+}
+
+

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Educativo</title>
+    <style>
+        html {
+            font-size: 1vw;
+        }
+
+        body {
+            background-color: #9E9E9E;
+        }
+
+        header {
+            background-color: #006B5A;
+            height: 10vh;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            padding: 0vh 1vw;
+            align-items: center;
+            border-bottom: solid #d0cfcf;
+            box-sizing: border-box;
+            justify-content: space-between;
+        }
+
+        header table {
+            padding: 0 10vw;
+            position: static;
+            border-collapse: collapse;
+            user-select: none;
+            table-layout: fixed;
+        }
+
+        header td {
+            padding: 0 2vw;
+            width: 6vw;
+            height: 3vw;
+            text-align: center;
+            word-wrap: break-all;
+        }
+
+        header td:hover {
+            background-color: #024e41;
+            color: white;
+            font-weight: bold;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        #SELECTED {
+            background-color: #024e41;
+            color: white;
+            font-weight: bold;
+        }
+
+        #img {
+            width: 2.5vw;
+            height: 3vw;
+        }
+
+        #img:hover {
+            cursor: pointer;
+        }
+
+        #bod {
+            padding: 12vh 5vw;
+            width: 90%;
+            height: auto;
+            background-color: white;
+        }
+
+        h2 {
+            color: #004d40;
+            margin-top: 3vh;
+        }
+
+        ul {
+            margin-bottom: 2vh;
+        }
+
+        li {
+            margin: 0.5vh 0;
+        }
+
+        div a {
+            display: inline-block;
+            background-color: #006B5A;
+            color: white;
+            padding: 1vh 2vw;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 1vh;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        div a:hover {
+            background-color: #024e41;
+            transform: scale(1.05);
+        }
+
+        .plan-estudios ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .plan-estudios>ul {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2vw;
+        }
+
+        .plan-estudios li {
+            margin-bottom: 0.8em;
+        }
+
+        .plan-estudios strong {
+            display: block;
+            font-size: 1.2em;
+            color: #024e41;
+            margin-bottom: 0.4em;
+            border-bottom: 0.5vh solid #ccc;
+            padding-bottom: 0.2em;
+        }
+
+        .plan-estudios ul ul {
+            margin-left: 1em;
+            padding-left: 1em;
+            border-left: 0.5vh solid #ddd;
+        }
+    </style>
+
+    <link rel="icon"
+        href="https://www.wradio.com.co/resizer/v2/NWOYH7OCBNDGNATWHXXHNNWR54.jpg?auth=4a57edbe706744dc6a6997b3e3cb6323c3d4986381522b175fcb497fe2c4c1eb&width=650&height=488&quality=70&smart=true"
+        type="image/png">
+</head>
+
+<body>
+    <header>
+        <table>
+            <tr>
+                <td onclick="window.location.href='index.html'">Inicio</td>
+                <td id="SELECTED">Plan Educativo</td>
+                <td onclick="window.location.href='pagina.html'">Laboratorio Industrial</td>
+                <td onclick="window.location.href='LabManufactura.html'">Laboratorio Manufactura</td>
+            </tr>
+        </table>
+        <h1>Ingeniería Industrial</h1>
+        <a href="https://saltillo.tecnm.mx" target="_blank">
+            <img src="https://its-site-bucket.s3.us-west-2.amazonaws.com/escudo_2977c841a7.png" id="img">
+        </a>
+    </header>
+
+    <div id="bod">
+        <h2>Plan Educativo</h2>
+
+        <div class="plan-estudios">
+            <ul>
+                <li><strong>Año 1 - Semestre 1</strong>
+                    <ul>
+                        <li>Fundamentos de Investigación</li>
+                        <li>Taller de Herramientas Intelectuales</li>
+                        <li>Taller de Ética</li>
+                        <li>Química</li>
+                        <li>Cálculo Diferencial</li>
+                        <li>Dibujo Industrial</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 1 - Semestre 2</strong>
+                    <ul>
+                        <li>Electricidad y Electrónica Industrial</li>
+                        <li>Probabilidad y Estadística</li>
+                        <li>Propiedades de los Materiales</li>
+                        <li>Análisis de la Realidad Nacional</li>
+                        <li>Cálculo Integral</li>
+                        <li>Taller de Liderazgo</li>
+                        <li>Ingeniería de Sistemas</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 2 - Semestre 3</strong>
+                    <ul>
+                        <li>Metrología y Normalización</li>
+                        <li>Estadística Inferencial I</li>
+                        <li>Álgebra Lineal</li>
+                        <li>Estudio de Trabajo I</li>
+                        <li>Cálculo Vectorial</li>
+                        <li>Actividades Complementarias</li>
+                        <li>Economía</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 2 - Semestre 4</strong>
+                    <ul>
+                        <li>Procesos de Fabricación</li>
+                        <li>Estadística Inferencial II</li>
+                        <li>Física</li>
+                        <li>Estudio de Trabajo II</li>
+                        <li>Algoritmos y Lenguajes de Programación</li>
+                        <li>Higiene y Seguridad Industrial</li>
+                        <li>Investigación de Operaciones I</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 3 - Semestre 5</strong>
+                    <ul>
+                        <li>Administración de Proyectos</li>
+                        <li>Control Estadístico de la Calidad</li>
+                        <li>Gestión de Costos</li>
+                        <li>Desarrollo Sustentable</li>
+                        <li>Administración de Operaciones I</li>
+                        <li>Ergonomía</li>
+                        <li>Investigación de Operaciones II</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 3 - Semestre 6</strong>
+                    <ul>
+                        <li>Taller de Investigación I</li>
+                        <li>Administración de Mantenimiento</li>
+                        <li>Ingeniería Económica</li>
+                        <li>Mercadotecnia</li>
+                        <li>Administración de Operaciones II</li>
+                        <li>Seminario de Negocios</li>
+                        <li>Simulación</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 4 - Semestre 7</strong>
+                    <ul>
+                        <li>Taller de Investigación II</li>
+                        <li>Logística y Cadena de Suministros</li>
+                        <li>Planificación Financiera</li>
+                        <li>Gestión de los Sistemas de Calidad</li>
+                        <li>Planeación y Diseño de Instalaciones</li>
+                        <li>Ingeniería de Calidad</li>
+                        <li>Sistemas de Manufactura</li>
+                        <li>Tópicos de la Industria Automotriz I</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 4 - Semestre 8</strong>
+                    <ul>
+                        <li>Formulación y Evaluación de Proyectos</li>
+                        <li>Manufactura Integrada por Computadora</li>
+                        <li>Relaciones Industriales</li>
+                        <li>Simulación Avanzada</li>
+                        <li>Tópicos de Manufactura Avanzada</li>
+                        <li>Tópicos de la Industria Automotriz II</li>
+                        <li>Tópicos de Optimización de Procesos</li>
+                    </ul>
+                </li>
+
+                <li><strong>Año 5 - Semestre 9</strong>
+                    <ul>
+                        <li>Residencia Profesional</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <h2>Retículas</h2>
+        <a href="https://its-site-bucket.s3.us-west-2.amazonaws.com/RETICULA_INDUSTRIAL_MOUDULO_DE_ESPECIALIDAD_EN_MANUFACTURA_97_d64c30603b.pdf"
+            target="_blank">
+            Retícula Industrial - Manufactura
+        </a>
+        <a href="https://its-site-bucket.s3.us-west-2.amazonaws.com/INDUSTRIAL_VESPERTINO_Mod_78_Manufactura_3aefee3a06.pdf"
+            target="_blank">
+            Retícula Industrial Vespertino Manufactura
+        </a>
+    </div>
+</body>
+
+</html>
